@@ -59,10 +59,30 @@ flutter run
 ## Tests
 
 ```bash
-flutter test test/unit
+flutter test test/unit test/widget test/golden   # what CI runs
+flutter test integration_test                    # sign-in flow, needs a device or emulator
 ```
 
-Continuous integration runs `flutter analyze` and the unit tests on every push to `main` and on every pull request (`.github/workflows/ci.yml`).
+| Folder | Covers |
+| --- | --- |
+| `test/unit/` | Streak, velocity and juz rules, models, Quran page data, sign-in state in `AppProvider` (mocked with `mocktail`) |
+| `test/widget/` | Login screen behaviour, including the wrong-password message |
+| `test/golden/` | Login screen in light and dark, compared with stored images |
+| `integration_test/` | The sign-in flow end to end |
+
+Continuous integration runs `flutter analyze` and the unit, widget and golden tests on every push to `main` and on
+every pull request (`.github/workflows/ci.yml`).
+
+## Related projects
+
+- [huffaz](https://github.com/mubarakar95/huffaz): the web dashboard for the same institutions (Next.js and Supabase).
+- [huffaz-api](https://github.com/mubarakar95/huffaz-api): a separate NestJS backend built to explore queues, live
+  updates and multi-database design. It is **not** connected to this app or its Supabase database.
+
+## Notes
+
+- `plan/` holds the prompts used to plan the daily, weekly and monthly reports and teacher management.
+- Local Hive files and test dumps are ignored by git and never committed.
 
 ## Status
 
