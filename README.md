@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://github.com/mubarakar95/huffaz-app">
-    <img src="docs/images/huffaz-logo.png" alt="Huffaz App logo" width="88" />
+    <img src="docs/images/huffaz-logo.png" alt="Huffaz App logo" width="144" />
   </a>
 
   <h1>Huffaz App</h1>
