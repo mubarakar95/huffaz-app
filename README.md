@@ -29,7 +29,7 @@
 
   <br />
 
-  <img src="docs/images/hero-banner.jpg" alt="Huffaz App Mobile Showcase — Dashboard, Student Daily Pace, and Class Reports" width="100%" />
+  <img src="docs/images/hero-banner.jpg" alt="Huffaz App — Quran Hifz Tracker with Daily Goal Tracking, Sabaq Pace, 6-Box Hive Cache, and Supabase RLS" width="100%" />
 </div>
 
 <br />
@@ -71,8 +71,8 @@ It shares its Supabase backend and data model with the web dashboard while maint
       <br /><sub><b>Daily Hifz Hub</b> — 604-page tracking &amp; daily goals</sub>
     </td>
     <td align="center" width="33.33%">
-      <img src="docs/images/05-institution-hub.jpg" alt="One calm hub for every teacher" width="100%" />
-      <br /><sub><b>Teacher &amp; Admin Dashboard</b> — live daily completion</sub>
+      <img src="docs/images/05-institution-hub.jpg" alt="One calm hub for every teacher — 35% daily classes and 114 surahs indexed" width="100%" />
+      <br /><sub><b>Teacher &amp; Admin Dashboard</b> — daily pace, 114 surahs &amp; goals</sub>
     </td>
     <td align="center" width="33.33%">
       <img src="docs/images/02-students-roster-search.jpg" alt="Manage over 30 Juz students" width="100%" />
@@ -168,7 +168,7 @@ Navigation uses `go_router` with an `AppShell` bottom navigation bar. Unauthenti
 ## Architecture
 
 <p align="center">
-  <img src="docs/images/architecture-flowchart.png" alt="Huffaz Mobile Architecture — Presentation, AppProvider, Hive Cache, Pure Dart Rules, Services, and Supabase RLS" width="100%" />
+  <img src="docs/images/architecture-flowchart.png" alt="Huffaz Mobile Architecture — Auth &amp; Router, Screens &amp; Sheets, AppProvider, 6-Box Hive Cache, Pure Dart Rules, Scoped Services, Supabase RLS, and Local Notifications" width="100%" />
 </p>
 
 | Layer | Folder | Responsibility |
