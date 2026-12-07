@@ -2,6 +2,10 @@
 
 How the Huffaz mobile app is organised and why. Features and setup are in the [README](../README.md).
 
+<p align="center">
+  <img src="images/architecture-flowchart.png" alt="Huffaz Mobile Architecture — Presentation, AppProvider, Hive Cache, Pure Dart Rules, Services, and Supabase RLS" width="100%" />
+</p>
+
 ## Design goals
 
 1. Open instantly with the last known data, even on a poor connection.
